@@ -2,7 +2,7 @@
 
 **Infrastructure & Automation Engineer | Aspiring Platform Engineer**
 
-📍 Singapore
+📍 Singapore · [Connect with me on LinkedIn](https://www.linkedin.com/in/goh-chun-hwee-991ab614/)
 
 I'm an infrastructure engineer with a Computer Science background and hands-on experience in enterprise virtualisation, infrastructure design, security automation and disaster recovery.
 
